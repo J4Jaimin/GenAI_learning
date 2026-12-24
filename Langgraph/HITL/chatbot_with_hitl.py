@@ -19,7 +19,7 @@ load_dotenv()
 # -------------------
 # 1. LLM
 # -------------------
-llm = llm = ChatOpenAI(
+llm = ChatOpenAI(
     model="openai/gpt-oss-120b",
     base_url="https://api.groq.com/openai/v1",
     api_key=os.getenv("GROQ_API_KEY"),
